@@ -1257,6 +1257,10 @@ set(hs_dump_SRCS
     src/som/slot_manager_dump.h
     src/rose/rose_build_dump.cpp
     src/rose/rose_build_dump.h
+    src/rose/rose_dump_dependency.cpp
+    src/rose/rose_dump_internal.h
+    src/rose/rose_dump_layout.cpp
+    src/rose/rose_dump_lily.cpp
     src/rose/rose_in_dump.cpp
     src/rose/rose_in_dump.h
     src/util/dump_charclass.cpp
